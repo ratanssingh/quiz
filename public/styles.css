@@ -1,0 +1,94 @@
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5; 
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+h2 {
+    color: #1c2a4d;
+    text-align: center;
+}
+
+
+#quiz-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 2rem 2.5rem;
+    width: 100%;
+    max-width: 500px; 
+    text-align: center;
+}
+
+
+#quiz-card h3 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    color: #1c2a4d;
+}
+
+
+#choices {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem; 
+    margin: 2rem 0;
+}
+
+
+button {
+    font-size: 1rem;
+    padding: 0.8rem;
+    border: 1px solid #dcdcdc;
+    background-color: #f9f9f9;
+    color: #333;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    text-align: left;
+}
+
+button:hover {
+    background-color: #e9ecef; /* A subtle highlight on hover */
+    transform: translateY(-2px); /* Lifts the button slightly on hover */
+}
+
+button:active {
+    transform: translateY(0); /* Resets the lift when clicking */
+}
+
+
+/* --- Reset Button specific styles (if needed) --- */
+#reset {
+    background-color: #007bff; /* A nice blue for the primary action */
+    color: white;
+    border: none;
+    font-weight: bold;
+    text-align: center;
+}
+
+#reset:hover {
+    background-color: #0056b3; /* A darker blue on hover */
+}
+
+/* --- Progress Text Styling --- */
+#progress {
+    font-size: 0.9rem;
+    color: #6c757d; /* A muted color */
+    margin-top: 1.5rem;
+}
+
+/* --- Final Score Styling --- */
+#quiz-card p {
+    font-size: 1.2rem;
+}
